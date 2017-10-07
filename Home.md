@@ -1,1 +1,3 @@
-Welcome to the Dig-1.12.1 wiki!
+# Dig Wiki [WIP]
+***
+Dig is a mod that allows the player to shift-right-click on blocks of their choosing to effectively 'dig' through them for resources. The blocks that the player can dig through, and the resources that they can obtain from them can all be defined inside a '.ds' file that they can create inside the pre-defined scripts folder, by default: "/dig". This folder can be redefined in the config file.
