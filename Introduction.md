@@ -11,10 +11,10 @@ The syntax for the script files is as follows:
 `item_registry_name` is simply the registry name of the item that you want to use. An example is minecraft's flint item would appear as: `minecraft:flint`
 
 `GENERIC` would just be a keyword that can be used to specify a general item type to use a tool. Currently supported are:
-**HAND** - Allows the player to use their hand as the tool.
-**TOOL** - Anything that minecraft considers to be a 'tool' could be used.
-**PICKAXE** - Anything that minecraft considers to be a 'pickaxe' could be used.
-**SHOVEL** - Anything that minecraft considers to be a 'shovel' could be used.
+* **HAND** - Allows the player to use their hand as the tool.
+* **TOOL** - Anything that minecraft considers to be a 'tool' could be used.
+* **PICKAXE** - Anything that minecraft considers to be a 'pickaxe' could be used.
+* **SHOVEL** - Anything that minecraft considers to be a 'shovel' could be used.
 
 Examples of correct tool section syntax is as follows:
 
@@ -22,3 +22,19 @@ Examples of correct tool section syntax is as follows:
 `[!minecraft:flint`
 `[minecraft:wooden_pickaxe]`
 `[~minecraft:wooden_pickaxe]`
+
+`(block_modid)` and `block_name` are both self-explanatory. The player can find these by looking at a block's registry name as it will comprise of both.
+
+`meta` is simply the metadata of the block or item.
+
+`durability` affects how many times the player can 'dig' through a block before it breaks.
+
+Here are examples of complete lines:
+
+* `[HAND](minecraft)dirt:0=4|(minecraft)dye:15=100` => This will apply a durability of 4 on dirt blocks and will yield bonemeal after every 'dig'
+
+* `[~minecraft:iron_pickaxe](minecraft)iron_ore:0=9|(minecraft)iron_nugget:0=100` => Allows the player to use an iron pickaxe to dig through a block of iron ore for iron nuggets, damaging the iron pickaxe when done.
+
+If you have any issues with the mod, please feel free to post them on the Issue tracker and i'll do my best to get it fixed.
+
+Enjoy!
