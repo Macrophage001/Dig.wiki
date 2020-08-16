@@ -1,6 +1,9 @@
 # Commands
 
-There are currently two commands that can be used in this mod:
+All commands are prefaced with the **'dig'** identifier (i.e. '/dig list')
 
-* `res_reload` Allows the player to reload all the available script files.
-* `res_list` Lists out all the blocks and resources that you have currently defined.
+**list**: Lists out all available blocks and entities that can be dug/stolen from.
+
+**nbt**: Copies the nbt data of the item in the player's hand. Note that if the nbt has a damage value associated with it, the value will be ignored when using it as the 'tool_nbt'.
+
+**reload**: Reloads all json files that contain valid blocks and entities that can be dug/stolen from.
