@@ -1,5 +1,5 @@
-The json format for creating blocks that can be dug from can be found here: https://pastebin.com/K8Z4fFRq
+The JSON format for creating blocks that can be dug from can be found here: https://pastebin.com/K8Z4fFRq
 
 Thing(s) to keep in mind:
->Some nbt values have a 'Damage:#' entry in them. This is ignored by the mod. So if in the value for 'tool_nbt' a Damage entry is found, the mod will not see it and only look at everything else within the nbt data.
+>Some NBT values have a 'Damage:#' entry in them. This is ignored by the mod. So if in the value for 'tool_nbt' a Damage entry is found, the mod will not see it and only look at everything else within the NBT data.
 
