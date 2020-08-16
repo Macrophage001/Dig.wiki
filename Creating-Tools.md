@@ -1,0 +1,5 @@
+Tools can be any item, even enchanted ones. To use enchanted items as tools, you need to use the **'nbt'** sub-command to copy the nbt data of the enchanted item. Then, when creating your drops for a block, make sure to specify that the tool has a specific nbt you wish to use by adding the "tool_nbt" key and placing the copied nbt data as its value.
+
+Example Tool Requirement (Diamond Shovel with Fortune 3 vs. Normal Diamond Shovel): https://pastebin.com/pTMeYMVa
+
+Keep in mind that, currently, the nbt data is read literally. That means that if you make a tool requirement that has only fortune 3 as it's nbt value, You won't get the same drops if you use another tool that has Fortune 3 AND Efficiency 5 for example. You'd need to create one tool requirement for Fortune 3 and one Fortune 3 and Efficiency 5.
