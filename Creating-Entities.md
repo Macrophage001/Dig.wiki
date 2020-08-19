@@ -8,3 +8,5 @@ Thing(s) to keep in mind:
 
 >Some nbt values have a 'Damage:#' entry in them. This is ignored by the mod. So if in the value for 'tool_nbt' a Damage entry is found, the mod will not see it and only look at everything else within the nbt data.
 
+>Some entities (Like sheep, and horses) have there own right-click functionality which interferes with this mod, making it so that, for the time being, those mobs can't be used.
+
